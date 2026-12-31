@@ -6,7 +6,7 @@ This archive accompanies *How Much More Information Is Needed for Batch Allocati
 
 ## Obtain the software
 
-Use the source archive of release v1.0.0 or check out the reproduction-v1 branch. The default branch is not the reproducibility package. Check file integrity with `shasum -a 256 -c SHA256SUMS` from the extracted directory.
+Use the source archive of release v1.0.0 for the exact version cited in the article, or check out the main branch for the current files. Check file integrity with `shasum -a 256 -c SHA256SUMS` from the extracted directory.
 
 ## Run from this directory
 
