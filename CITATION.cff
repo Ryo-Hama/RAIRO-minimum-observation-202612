@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Cite this software using the version-specific DOI on the Zenodo record."
+type: software
+title: "Reproduction code and numerical results for batch allocation to two servers with known workload order"
+version: "1.0.0"
+authors:
+  - family-names: Hamamoto
+    given-names: Ryo
+    orcid: "https://orcid.org/0000-0002-1430-3470"
+license: MIT
+repository-code: "https://github.com/Ryo-Hama/RAIRO-minimum-observation-202612"
+url: "https://github.com/Ryo-Hama/RAIRO-minimum-observation-202612/tree/reproduction-v1"

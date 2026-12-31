@@ -1,0 +1,10 @@
+{
+  "title": "Reproduction code and numerical results for batch allocation to two servers with known workload order",
+  "creators": [
+    {"name":"Hamamoto, Ryo","orcid":"0000-0002-1430-3470"}
+  ],
+  "upload_type":"software",
+  "description":"<p>Reproduction materials for the manuscript <em>How Much More Information Is Needed for Batch Allocation to Two Servers with Known Workload Order?</em> Python scripts compute per-server report sizes for a prescribed bound on worst-case excess total completion time. They compare separate thresholds with aligned equal-width reports and check small cases by enumeration.</p><p>Of 295,200 parameter triples, 215,064 require more than the workload order. The release also includes 43,200 fixed-width comparisons. See README.md for instructions and DATA.md for column definitions.</p><p>The MIT licence applies to Python code only. The numerical tables and standalone documentation are available under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). See LICENSE.md for the scope of each licence.</p>",
+  "keywords":["batch allocation","parallel machine scheduling","total completion time","distributed reporting","worst-case regret"],
+  "license":"MIT"
+}
